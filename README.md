@@ -1,8 +1,8 @@
 ## Payments-App 
 
-#### Seamlessly manage transactions, transfer funds securely, and connect with friends effortlessly in one intuitive platform.
+#### Peer-to-peer payments: JWT sign-in, REST APIs, and MongoDB transactions so a transfer debits and credits in one step.
 
-#### [paymentsapp-priyam.vercel.app](https://paymentsapp-priyam.vercel.app)
+#### [paymentsapp.in](https://paymentsapp.in)
 
 ##### Configure .env in /backend
 
